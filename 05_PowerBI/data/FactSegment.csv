@@ -1,0 +1,161 @@
+Scenario,FiscalYear,QuarterNo,Period,Account,Segment,Value
+Budget,FY27,1,Q1 FY27,Segment revenue,Financial Services,13031.9941
+Actual,FY27,1,Q1 FY27,Segment revenue,Financial Services,13463
+Prior Year,FY27,1,Q1 FY27,Segment revenue,Financial Services,11796
+Budget,FY27,1,Q1 FY27,Segment profit,Financial Services,3304.7778
+Actual,FY27,1,Q1 FY27,Segment profit,Financial Services,3662
+Prior Year,FY27,1,Q1 FY27,Segment profit,Financial Services,2973
+Budget,FY27,1,Q1 FY27,Segment revenue,Manufacturing,7606.2392
+Actual,FY27,1,Q1 FY27,Segment revenue,Manufacturing,7668
+Prior Year,FY27,1,Q1 FY27,Segment revenue,Manufacturing,6804
+Budget,FY27,1,Q1 FY27,Segment profit,Manufacturing,1682.2947
+Actual,FY27,1,Q1 FY27,Segment profit,Manufacturing,1685
+Prior Year,FY27,1,Q1 FY27,Segment profit,Manufacturing,1417
+Budget,FY27,1,Q1 FY27,Segment revenue,"Energy, Utilities, Resources & Services",6331.8012
+Actual,FY27,1,Q1 FY27,Segment revenue,"Energy, Utilities, Resources & Services",6452
+Prior Year,FY27,1,Q1 FY27,Segment revenue,"Energy, Utilities, Resources & Services",5742
+Budget,FY27,1,Q1 FY27,Segment profit,"Energy, Utilities, Resources & Services",1588.0203
+Actual,FY27,1,Q1 FY27,Segment profit,"Energy, Utilities, Resources & Services",1576
+Prior Year,FY27,1,Q1 FY27,Segment profit,"Energy, Utilities, Resources & Services",1437
+Budget,FY27,1,Q1 FY27,Segment revenue,Retail,6154.008
+Actual,FY27,1,Q1 FY27,Segment revenue,Retail,6172
+Prior Year,FY27,1,Q1 FY27,Segment revenue,Retail,5651
+Budget,FY27,1,Q1 FY27,Segment profit,Retail,1887.749
+Actual,FY27,1,Q1 FY27,Segment profit,Retail,1701
+Prior Year,FY27,1,Q1 FY27,Segment profit,Retail,1691
+Budget,FY27,1,Q1 FY27,Segment revenue,Communication,5678.0689
+Actual,FY27,1,Q1 FY27,Segment revenue,Communication,5791
+Prior Year,FY27,1,Q1 FY27,Segment revenue,Communication,5097
+Budget,FY27,1,Q1 FY27,Segment profit,Communication,1004.7744
+Actual,FY27,1,Q1 FY27,Segment profit,Communication,1180
+Prior Year,FY27,1,Q1 FY27,Segment profit,Communication,880
+Budget,FY27,1,Q1 FY27,Segment revenue,Hi-Tech,3605.2271
+Actual,FY27,1,Q1 FY27,Segment revenue,Hi-Tech,3710
+Prior Year,FY27,1,Q1 FY27,Segment revenue,Hi-Tech,3296
+Budget,FY27,1,Q1 FY27,Segment profit,Hi-Tech,833.981
+Actual,FY27,1,Q1 FY27,Segment profit,Hi-Tech,911
+Prior Year,FY27,1,Q1 FY27,Segment profit,Hi-Tech,769
+Budget,FY27,1,Q1 FY27,Segment revenue,Life Sciences,2981.3876
+Actual,FY27,1,Q1 FY27,Segment revenue,Life Sciences,3842
+Prior Year,FY27,1,Q1 FY27,Segment revenue,Life Sciences,2744
+Budget,FY27,1,Q1 FY27,Segment profit,Life Sciences,592.6876
+Actual,FY27,1,Q1 FY27,Segment profit,Life Sciences,619
+Prior Year,FY27,1,Q1 FY27,Segment profit,Life Sciences,553
+Budget,FY27,1,Q1 FY27,Segment revenue,All other segments,1236.9475
+Actual,FY27,1,Q1 FY27,Segment revenue,All other segments,1113
+Prior Year,FY27,1,Q1 FY27,Segment revenue,All other segments,1149
+Budget,FY27,1,Q1 FY27,Segment profit,All other segments,183.8817
+Actual,FY27,1,Q1 FY27,Segment profit,All other segments,75
+Prior Year,FY27,1,Q1 FY27,Segment profit,All other segments,225
+Budget,FY27,2,Q2 FY27,Segment revenue,Financial Services,13287.8855
+Actual,FY27,2,Q2 FY27,Segment revenue,Financial Services,13774
+Prior Year,FY27,2,Q2 FY27,Segment revenue,Financial Services,12320
+Budget,FY27,2,Q2 FY27,Segment profit,Financial Services,3370.4218
+Actual,FY27,2,Q2 FY27,Segment profit,Financial Services,3644
+Prior Year,FY27,2,Q2 FY27,Segment profit,Financial Services,3059
+Budget,FY27,2,Q2 FY27,Segment revenue,Manufacturing,8018.3456
+Actual,FY27,2,Q2 FY27,Segment revenue,Manufacturing,7913
+Prior Year,FY27,2,Q2 FY27,Segment revenue,Manufacturing,7347
+Budget,FY27,2,Q2 FY27,Segment profit,Manufacturing,1773.8957
+Actual,FY27,2,Q2 FY27,Segment profit,Manufacturing,1694
+Prior Year,FY27,2,Q2 FY27,Segment profit,Manufacturing,1752
+Budget,FY27,2,Q2 FY27,Segment revenue,"Energy, Utilities, Resources & Services",6400.0741
+Actual,FY27,2,Q2 FY27,Segment revenue,"Energy, Utilities, Resources & Services",6975
+Prior Year,FY27,2,Q2 FY27,Segment revenue,"Energy, Utilities, Resources & Services",5945
+Budget,FY27,2,Q2 FY27,Segment profit,"Energy, Utilities, Resources & Services",1605.5057
+Actual,FY27,2,Q2 FY27,Segment profit,"Energy, Utilities, Resources & Services",1986
+Prior Year,FY27,2,Q2 FY27,Segment profit,"Energy, Utilities, Resources & Services",1506
+Budget,FY27,2,Q2 FY27,Segment revenue,Retail,5995.2032
+Actual,FY27,2,Q2 FY27,Segment revenue,Retail,5664
+Prior Year,FY27,2,Q2 FY27,Segment revenue,Retail,5639
+Budget,FY27,2,Q2 FY27,Segment profit,Retail,1839.375
+Actual,FY27,2,Q2 FY27,Segment profit,Retail,1707
+Prior Year,FY27,2,Q2 FY27,Segment profit,Retail,1720
+Budget,FY27,2,Q2 FY27,Segment revenue,Communication,5869.5864
+Actual,FY27,2,Q2 FY27,Segment revenue,Communication,6150
+Prior Year,FY27,2,Q2 FY27,Segment revenue,Communication,5397
+Budget,FY27,2,Q2 FY27,Segment profit,Communication,1038.9972
+Actual,FY27,2,Q2 FY27,Segment profit,Communication,1146
+Prior Year,FY27,2,Q2 FY27,Segment profit,Communication,1017
+Budget,FY27,2,Q2 FY27,Segment revenue,Hi-Tech,3954.2871
+Actual,FY27,2,Q2 FY27,Segment revenue,Hi-Tech,3332
+Prior Year,FY27,2,Q2 FY27,Segment revenue,Hi-Tech,3703
+Budget,FY27,2,Q2 FY27,Segment profit,Hi-Tech,914.9515
+Actual,FY27,2,Q2 FY27,Segment profit,Hi-Tech,795
+Prior Year,FY27,2,Q2 FY27,Segment profit,Hi-Tech,763
+Budget,FY27,2,Q2 FY27,Segment revenue,Life Sciences,3036.8598
+Actual,FY27,2,Q2 FY27,Segment revenue,Life Sciences,4145
+Prior Year,FY27,2,Q2 FY27,Segment revenue,Life Sciences,2863
+Budget,FY27,2,Q2 FY27,Segment profit,Life Sciences,603.8872
+Actual,FY27,2,Q2 FY27,Segment profit,Life Sciences,631
+Prior Year,FY27,2,Q2 FY27,Segment profit,Life Sciences,534
+Budget,FY27,2,Q2 FY27,Segment revenue,All other segments,1341.0686
+Actual,FY27,2,Q2 FY27,Segment revenue,All other segments,1291
+Prior Year,FY27,2,Q2 FY27,Segment revenue,All other segments,1276
+Budget,FY27,2,Q2 FY27,Segment profit,All other segments,199.436
+Actual,FY27,2,Q2 FY27,Segment profit,All other segments,86
+Prior Year,FY27,2,Q2 FY27,Segment profit,All other segments,184
+Budget,FY27,3,Q3 FY27,Segment revenue,Financial Services,13584.5874
+Prior Year,FY27,3,Q3 FY27,Segment revenue,Financial Services,12817
+Budget,FY27,3,Q3 FY27,Segment profit,Financial Services,3439.7558
+Prior Year,FY27,3,Q3 FY27,Segment profit,Financial Services,3236
+Budget,FY27,3,Q3 FY27,Segment revenue,Manufacturing,8118.6816
+Prior Year,FY27,3,Q3 FY27,Segment revenue,Manufacturing,7570
+Budget,FY27,3,Q3 FY27,Segment profit,Manufacturing,1792.553
+Prior Year,FY27,3,Q3 FY27,Segment profit,Manufacturing,1735
+Budget,FY27,3,Q3 FY27,Segment revenue,"Energy, Utilities, Resources & Services",6364.3765
+Prior Year,FY27,3,Q3 FY27,Segment revenue,"Energy, Utilities, Resources & Services",6016
+Budget,FY27,3,Q3 FY27,Segment profit,"Energy, Utilities, Resources & Services",1593.7756
+Prior Year,FY27,3,Q3 FY27,Segment profit,"Energy, Utilities, Resources & Services",1493
+Budget,FY27,3,Q3 FY27,Segment revenue,Retail,6089.9084
+Prior Year,FY27,3,Q3 FY27,Segment revenue,Retail,5829
+Budget,FY27,3,Q3 FY27,Segment profit,Retail,1865.7758
+Prior Year,FY27,3,Q3 FY27,Segment profit,Retail,1867
+Budget,FY27,3,Q3 FY27,Segment revenue,Communication,5897.279
+Prior Year,FY27,3,Q3 FY27,Segment revenue,Communication,5518
+Budget,FY27,3,Q3 FY27,Segment profit,Communication,1041.3278
+Prior Year,FY27,3,Q3 FY27,Segment profit,Communication,936
+Budget,FY27,3,Q3 FY27,Segment revenue,Hi-Tech,3537.4323
+Prior Year,FY27,3,Q3 FY27,Segment revenue,Hi-Tech,3371
+Budget,FY27,3,Q3 FY27,Segment profit,Hi-Tech,816.9562
+Prior Year,FY27,3,Q3 FY27,Segment profit,Hi-Tech,767
+Budget,FY27,3,Q3 FY27,Segment revenue,Life Sciences,3405.3944
+Prior Year,FY27,3,Q3 FY27,Segment revenue,Life Sciences,3267
+Budget,FY27,3,Q3 FY27,Segment profit,Life Sciences,675.6864
+Prior Year,FY27,3,Q3 FY27,Segment profit,Life Sciences,698
+Budget,FY27,3,Q3 FY27,Segment revenue,All other segments,1126.7821
+Prior Year,FY27,3,Q3 FY27,Segment revenue,All other segments,1091
+Budget,FY27,3,Q3 FY27,Segment profit,All other segments,167.0772
+Prior Year,FY27,3,Q3 FY27,Segment profit,All other segments,67
+Budget,FY27,4,Q4 FY27,Segment revenue,Financial Services,13323.5709
+Prior Year,FY27,4,Q4 FY27,Segment revenue,Financial Services,12976
+Budget,FY27,4,Q4 FY27,Segment profit,Financial Services,3384.0108
+Prior Year,FY27,4,Q4 FY27,Segment profit,Financial Services,3410
+Budget,FY27,4,Q4 FY27,Segment revenue,Manufacturing,7644.8531
+Prior Year,FY27,4,Q4 FY27,Segment revenue,Manufacturing,7358
+Budget,FY27,4,Q4 FY27,Segment profit,Manufacturing,1693.8717
+Prior Year,FY27,4,Q4 FY27,Segment profit,Manufacturing,1541
+Budget,FY27,4,Q4 FY27,Segment revenue,"Energy, Utilities, Resources & Services",6266.0406
+Prior Year,FY27,4,Q4 FY27,Segment revenue,"Energy, Utilities, Resources & Services",6114
+Budget,FY27,4,Q4 FY27,Segment profit,"Energy, Utilities, Resources & Services",1574.0164
+Prior Year,FY27,4,Q4 FY27,Segment profit,"Energy, Utilities, Resources & Services",1548
+Budget,FY27,4,Q4 FY27,Segment revenue,Retail,6030.2725
+Prior Year,FY27,4,Q4 FY27,Segment revenue,Retail,5958
+Budget,FY27,4,Q4 FY27,Segment profit,Retail,1852.1882
+Prior Year,FY27,4,Q4 FY27,Segment profit,Retail,1811
+Budget,FY27,4,Q4 FY27,Segment revenue,Communication,5955.3678
+Prior Year,FY27,4,Q4 FY27,Segment revenue,Communication,5752
+Budget,FY27,4,Q4 FY27,Segment profit,Communication,1056.2099
+Prior Year,FY27,4,Q4 FY27,Segment profit,Communication,1027
+Budget,FY27,4,Q4 FY27,Segment revenue,Hi-Tech,3617.0545
+Prior Year,FY27,4,Q4 FY27,Segment revenue,Hi-Tech,3558
+Budget,FY27,4,Q4 FY27,Segment profit,Hi-Tech,838.1537
+Prior Year,FY27,4,Q4 FY27,Segment profit,Hi-Tech,930
+Budget,FY27,4,Q4 FY27,Segment revenue,Life Sciences,3426.2723
+Prior Year,FY27,4,Q4 FY27,Segment revenue,Life Sciences,3393
+Budget,FY27,4,Q4 FY27,Segment profit,Life Sciences,682.4897
+Prior Year,FY27,4,Q4 FY27,Segment profit,Life Sciences,659
+Budget,FY27,4,Q4 FY27,Segment revenue,All other segments,1293.6997
+Prior Year,FY27,4,Q4 FY27,Segment revenue,All other segments,1293
+Budget,FY27,4,Q4 FY27,Segment profit,All other segments,192.8322
+Prior Year,FY27,4,Q4 FY27,Segment profit,All other segments,241

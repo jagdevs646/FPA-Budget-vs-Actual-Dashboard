@@ -1,0 +1,39 @@
+Period,StepOrder,Step,StepType,Value
+Q1 FY27,1,Budget operating profit,Total,9791.3914
+Q1 FY27,2,Volume,Change,-9.1074
+Q1 FY27,3,Currency,Change,342.026
+Q1 FY27,4,Cost of sales ratio,Change,287.642
+Q1 FY27,5,Selling and marketing ratio,Change,-118.4548
+Q1 FY27,6,General and administrative ratio,Change,-130.4972
+Q1 FY27,7,Other operating expense ratio,Change,0
+Q1 FY27,8,Actual operating profit,Total,10163
+Q2 FY27,1,Budget operating profit,Total,10059.6951
+Q2 FY27,2,Volume,Change,-98.4618
+Q2 FY27,3,Currency,Change,380.0067
+Q2 FY27,4,Cost of sales ratio,Change,91.5916
+Q2 FY27,5,Selling and marketing ratio,Change,13.0307
+Q2 FY27,6,General and administrative ratio,Change,-115.8623
+Q2 FY27,7,Other operating expense ratio,Change,0
+Q2 FY27,8,Actual operating profit,Total,10330
+Q3 FY27,1,Budget operating profit,Total,10106.1328
+Q3 FY27,2,Volume,Change,0
+Q3 FY27,3,Currency,Change,0
+Q3 FY27,4,Cost of sales ratio,Change,0
+Q3 FY27,5,Selling and marketing ratio,Change,0
+Q3 FY27,6,General and administrative ratio,Change,0
+Q3 FY27,7,Other operating expense ratio,Change,0
+Q4 FY27,1,Budget operating profit,Total,9986.9976
+Q4 FY27,2,Volume,Change,0
+Q4 FY27,3,Currency,Change,0
+Q4 FY27,4,Cost of sales ratio,Change,0
+Q4 FY27,5,Selling and marketing ratio,Change,0
+Q4 FY27,6,General and administrative ratio,Change,0
+Q4 FY27,7,Other operating expense ratio,Change,0
+YTD,1,Budget operating profit,Total,19851.0866
+YTD,2,Volume,Change,-107.5692
+YTD,3,Currency,Change,722.0326
+YTD,4,Cost of sales ratio,Change,379.2336
+YTD,5,Selling and marketing ratio,Change,-105.4241
+YTD,6,General and administrative ratio,Change,-246.3595
+YTD,7,Other operating expense ratio,Change,0
+YTD,8,Actual operating profit,Total,20493

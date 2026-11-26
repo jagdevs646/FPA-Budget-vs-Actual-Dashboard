@@ -1,0 +1,91 @@
+// =====================================================================================
+// FP&A Budget vs Actual - DAX measures
+// Fastest way to load them: Power BI Desktop > DAX query view > paste this whole file >
+// click "Update model with changes" (adds every measure in one go).
+// If your version does not show that button, create each measure with New measure and
+// paste the expression after the equals sign.
+// All measures live on the FactFinancials table. Variances: positive = favourable.
+// =====================================================================================
+DEFINE
+    // ---------------------------------------------------------------- base
+    MEASURE FactFinancials[Value] = SUM ( FactFinancials[Value] )
+    MEASURE FactFinancials[Actual] = CALCULATE ( [Value], DimScenario[Scenario] = "Actual" )
+    MEASURE FactFinancials[Budget] = CALCULATE ( [Value], DimScenario[Scenario] = "Budget" )
+    MEASURE FactFinancials[Prior Year] = CALCULATE ( [Value], DimScenario[Scenario] = "Prior Year" )
+    MEASURE FactFinancials[Outlook] = CALCULATE ( [Value], DimScenario[Scenario] = "Outlook" )
+
+    // Like-for-like: budget and prior year only for quarters that have actuals
+    MEASURE FactFinancials[Budget LFL] = CALCULATE ( [Budget], KEEPFILTERS ( DimPeriod[IsReported] = 1 ) )
+    MEASURE FactFinancials[Prior Year LFL] = CALCULATE ( [Prior Year], KEEPFILTERS ( DimPeriod[IsReported] = 1 ) )
+
+    // ---------------------------------------------------------------- variance
+    MEASURE FactFinancials[Variance] =
+        VAR Sign = IF ( SELECTEDVALUE ( DimAccount[AccountType] ) = "Expense", -1, 1 )
+        RETURN Sign * ( [Actual] - [Budget LFL] )
+    MEASURE FactFinancials[Variance %] = DIVIDE ( [Variance], ABS ( [Budget LFL] ) )
+    MEASURE FactFinancials[YoY %] = DIVIDE ( [Actual] - [Prior Year LFL], ABS ( [Prior Year LFL] ) )
+    MEASURE FactFinancials[Variance Colour] = IF ( [Variance] >= 0, "#00703C", "#C00000" )
+
+    // ---------------------------------------------------------------- headline lines
+    MEASURE FactFinancials[Revenue Actual] = CALCULATE ( [Actual], DimAccount[Account] = "Revenue" )
+    MEASURE FactFinancials[Revenue Budget] = CALCULATE ( [Budget LFL], DimAccount[Account] = "Revenue" )
+    MEASURE FactFinancials[Revenue Variance %] = DIVIDE ( [Revenue Actual] - [Revenue Budget], [Revenue Budget] )
+    MEASURE FactFinancials[Operating Profit Actual] = CALCULATE ( [Actual], DimAccount[Account] = "Operating profit" )
+    MEASURE FactFinancials[Operating Profit Budget] = CALCULATE ( [Budget LFL], DimAccount[Account] = "Operating profit" )
+    MEASURE FactFinancials[Operating Profit Variance %] = DIVIDE ( [Operating Profit Actual] - [Operating Profit Budget], [Operating Profit Budget] )
+    MEASURE FactFinancials[Net Profit Actual] = CALCULATE ( [Actual], DimAccount[Account] = "Net profit" )
+    MEASURE FactFinancials[Net Profit Budget] = CALCULATE ( [Budget LFL], DimAccount[Account] = "Net profit" )
+    MEASURE FactFinancials[Net Profit Variance %] = DIVIDE ( [Net Profit Actual] - [Net Profit Budget], [Net Profit Budget] )
+    MEASURE FactFinancials[EBITDA Actual] = CALCULATE ( [Actual], DimAccount[Account] = "EBITDA" )
+
+    // ---------------------------------------------------------------- margins
+    MEASURE FactFinancials[Gross Margin Actual] = DIVIDE ( CALCULATE ( [Actual], DimAccount[Account] = "Gross profit" ), [Revenue Actual] )
+    MEASURE FactFinancials[Gross Margin Budget] = DIVIDE ( CALCULATE ( [Budget LFL], DimAccount[Account] = "Gross profit" ), [Revenue Budget] )
+    MEASURE FactFinancials[Operating Margin Actual] = DIVIDE ( [Operating Profit Actual], [Revenue Actual] )
+    MEASURE FactFinancials[Operating Margin Budget] = DIVIDE ( [Operating Profit Budget], [Revenue Budget] )
+    MEASURE FactFinancials[Operating Margin Variance bps] = ( [Operating Margin Actual] - [Operating Margin Budget] ) * 10000
+    MEASURE FactFinancials[EBITDA Margin Actual] = DIVIDE ( [EBITDA Actual], [Revenue Actual] )
+    MEASURE FactFinancials[Operating Margin Prior Year] =
+        DIVIDE ( CALCULATE ( [Prior Year LFL], DimAccount[Account] = "Operating profit" ), CALCULATE ( [Prior Year LFL], DimAccount[Account] = "Revenue" ) )
+
+    // ---------------------------------------------------------------- full-year outlook (ignores the period slicer)
+    MEASURE FactFinancials[FY Budget] = CALCULATE ( [Budget], ALL ( DimPeriod ) )
+    MEASURE FactFinancials[FY Outlook] = CALCULATE ( [Outlook], ALL ( DimPeriod ) )
+    MEASURE FactFinancials[FY Outlook vs Budget] =
+        VAR Sign = IF ( SELECTEDVALUE ( DimAccount[AccountType] ) = "Expense", -1, 1 )
+        RETURN Sign * ( [FY Outlook] - [FY Budget] )
+    MEASURE FactFinancials[FY Outlook vs Budget %] = DIVIDE ( [FY Outlook vs Budget], ABS ( [FY Budget] ) )
+    MEASURE FactFinancials[FY Revenue Outlook] = CALCULATE ( [FY Outlook], DimAccount[Account] = "Revenue" )
+    MEASURE FactFinancials[FY Revenue Outlook vs Budget %] =
+        DIVIDE ( [FY Revenue Outlook] - CALCULATE ( [FY Budget], DimAccount[Account] = "Revenue" ), CALCULATE ( [FY Budget], DimAccount[Account] = "Revenue" ) )
+    // Actual where reported, outlook otherwise: use on the quarterly trend chart
+    MEASURE FactFinancials[Actual or Outlook] =
+        SUMX ( VALUES ( DimPeriod[QuarterNo] ),
+            IF ( CALCULATE ( MAX ( DimPeriod[IsReported] ) ) = 1, [Actual], [Outlook] ) )
+
+    // ---------------------------------------------------------------- segments (FactSegment)
+    MEASURE FactFinancials[Segment Value] = SUM ( FactSegment[Value] )
+    MEASURE FactFinancials[Segment Revenue Actual] = CALCULATE ( [Segment Value], FactSegment[Scenario] = "Actual", FactSegment[Account] = "Segment revenue" )
+    MEASURE FactFinancials[Segment Revenue Budget] = CALCULATE ( [Segment Value], FactSegment[Scenario] = "Budget", FactSegment[Account] = "Segment revenue", KEEPFILTERS ( DimPeriod[IsReported] = 1 ) )
+    MEASURE FactFinancials[Segment Revenue Prior Year] = CALCULATE ( [Segment Value], FactSegment[Scenario] = "Prior Year", FactSegment[Account] = "Segment revenue", KEEPFILTERS ( DimPeriod[IsReported] = 1 ) )
+    MEASURE FactFinancials[Segment Revenue Variance] = [Segment Revenue Actual] - [Segment Revenue Budget]
+    MEASURE FactFinancials[Segment Revenue Variance %] = DIVIDE ( [Segment Revenue Variance], [Segment Revenue Budget] )
+    MEASURE FactFinancials[Segment Revenue YoY %] = DIVIDE ( [Segment Revenue Actual] - [Segment Revenue Prior Year], [Segment Revenue Prior Year] )
+    MEASURE FactFinancials[Segment Profit Actual] = CALCULATE ( [Segment Value], FactSegment[Scenario] = "Actual", FactSegment[Account] = "Segment profit" )
+    MEASURE FactFinancials[Segment Profit Budget] = CALCULATE ( [Segment Value], FactSegment[Scenario] = "Budget", FactSegment[Account] = "Segment profit", KEEPFILTERS ( DimPeriod[IsReported] = 1 ) )
+    MEASURE FactFinancials[Segment Profit Variance] = [Segment Profit Actual] - [Segment Profit Budget]
+    MEASURE FactFinancials[Segment Margin Actual] = DIVIDE ( [Segment Profit Actual], [Segment Revenue Actual] )
+    MEASURE FactFinancials[Segment Margin Budget] = DIVIDE ( [Segment Profit Budget], [Segment Revenue Budget] )
+    MEASURE FactFinancials[Segment Margin Variance bps] = ( [Segment Margin Actual] - [Segment Margin Budget] ) * 10000
+    MEASURE FactFinancials[Segment Revenue Mix] = DIVIDE ( [Segment Revenue Actual], CALCULATE ( [Segment Revenue Actual], ALL ( DimSegment ) ) )
+
+    // ---------------------------------------------------------------- profit bridge (FactBridge)
+    MEASURE FactFinancials[Bridge Value] = SUM ( FactBridge[Value] )
+
+    // ---------------------------------------------------------------- text
+    MEASURE FactFinancials[Headline] =
+        "Revenue " & FORMAT ( [Revenue Actual], "#,##0" ) & " (" & FORMAT ( [Revenue Variance %], "+0.0%;-0.0%" ) & " vs budget); operating margin "
+            & FORMAT ( [Operating Margin Actual], "0.0%" ) & " (" & FORMAT ( [Operating Margin Variance bps], "+0;-0" ) & " bps)"
+
+EVALUATE
+    ROW ( "Revenue Actual", [Revenue Actual], "Revenue Budget", [Revenue Budget], "Operating Profit Actual", [Operating Profit Actual], "FY Revenue Outlook", [FY Revenue Outlook] )

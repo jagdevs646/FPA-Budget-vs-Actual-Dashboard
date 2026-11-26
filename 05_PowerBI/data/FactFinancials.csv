@@ -1,0 +1,225 @@
+Scenario,FiscalYear,QuarterNo,Period,Account,Value
+Budget,FY27,1,Q1 FY27,Revenue,46625.6735
+Actual,FY27,1,Q1 FY27,Revenue,48211
+Prior Year,FY27,1,Q1 FY27,Revenue,42279
+Outlook,FY27,1,Q1 FY27,Revenue,48211
+Budget,FY27,1,Q1 FY27,Cost of sales,32224.9564
+Actual,FY27,1,Q1 FY27,Cost of sales,33033
+Prior Year,FY27,1,Q1 FY27,Cost of sales,29224
+Outlook,FY27,1,Q1 FY27,Cost of sales,33033
+Budget,FY27,1,Q1 FY27,Gross profit,14400.717
+Actual,FY27,1,Q1 FY27,Gross profit,15178
+Prior Year,FY27,1,Q1 FY27,Gross profit,13055
+Outlook,FY27,1,Q1 FY27,Gross profit,15178
+Budget,FY27,1,Q1 FY27,Selling and marketing,2368.9966
+Actual,FY27,1,Q1 FY27,Selling and marketing,2568
+Prior Year,FY27,1,Q1 FY27,Selling and marketing,2208
+Outlook,FY27,1,Q1 FY27,Selling and marketing,2568
+Budget,FY27,1,Q1 FY27,General and administrative,2240.329
+Actual,FY27,1,Q1 FY27,General and administrative,2447
+Prior Year,FY27,1,Q1 FY27,General and administrative,2044
+Outlook,FY27,1,Q1 FY27,General and administrative,2447
+Budget,FY27,1,Q1 FY27,Other operating expenses,0
+Actual,FY27,1,Q1 FY27,Other operating expenses,0
+Prior Year,FY27,1,Q1 FY27,Other operating expenses,0
+Outlook,FY27,1,Q1 FY27,Other operating expenses,0
+Budget,FY27,1,Q1 FY27,Total operating expenses,4609.3256
+Actual,FY27,1,Q1 FY27,Total operating expenses,5015
+Prior Year,FY27,1,Q1 FY27,Total operating expenses,4252
+Outlook,FY27,1,Q1 FY27,Total operating expenses,5015
+Budget,FY27,1,Q1 FY27,Operating profit,9791.3914
+Actual,FY27,1,Q1 FY27,Operating profit,10163
+Prior Year,FY27,1,Q1 FY27,Operating profit,8803
+Outlook,FY27,1,Q1 FY27,Operating profit,10163
+Budget,FY27,1,Q1 FY27,Depreciation and amortisation,1286.775
+Actual,FY27,1,Q1 FY27,Depreciation and amortisation,1246
+Prior Year,FY27,1,Q1 FY27,Depreciation and amortisation,1141
+Outlook,FY27,1,Q1 FY27,Depreciation and amortisation,1246
+Budget,FY27,1,Q1 FY27,EBITDA,11078.1664
+Actual,FY27,1,Q1 FY27,EBITDA,11409
+Prior Year,FY27,1,Q1 FY27,EBITDA,9944
+Outlook,FY27,1,Q1 FY27,EBITDA,11409
+Budget,FY27,1,Q1 FY27,"Other income, net",841.725
+Actual,FY27,1,Q1 FY27,"Other income, net",865
+Prior Year,FY27,1,Q1 FY27,"Other income, net",937
+Outlook,FY27,1,Q1 FY27,"Other income, net",865
+Budget,FY27,1,Q1 FY27,Profit before tax,10633.1164
+Actual,FY27,1,Q1 FY27,Profit before tax,11028
+Prior Year,FY27,1,Q1 FY27,Profit before tax,9740
+Outlook,FY27,1,Q1 FY27,Profit before tax,11028
+Budget,FY27,1,Q1 FY27,Income tax expense,2991.0469
+Actual,FY27,1,Q1 FY27,Income tax expense,3253
+Prior Year,FY27,1,Q1 FY27,Income tax expense,2816
+Outlook,FY27,1,Q1 FY27,Income tax expense,3253
+Budget,FY27,1,Q1 FY27,Net profit,7642.0695
+Actual,FY27,1,Q1 FY27,Net profit,7775
+Prior Year,FY27,1,Q1 FY27,Net profit,6924
+Outlook,FY27,1,Q1 FY27,Net profit,7775
+Budget,FY27,1,Q1 FY27,Net profit attributable to owners,7633.2539
+Actual,FY27,1,Q1 FY27,Net profit attributable to owners,7769
+Prior Year,FY27,1,Q1 FY27,Net profit attributable to owners,6921
+Outlook,FY27,1,Q1 FY27,Net profit attributable to owners,7769
+Budget,FY27,1,Q1 FY27,Basic EPS,18.8654
+Actual,FY27,1,Q1 FY27,Basic EPS,19.19
+Prior Year,FY27,1,Q1 FY27,Basic EPS,16.7
+Outlook,FY27,1,Q1 FY27,Basic EPS,19.19
+Budget,FY27,2,Q2 FY27,Revenue,47903.3102
+Actual,FY27,2,Q2 FY27,Revenue,49244
+Prior Year,FY27,2,Q2 FY27,Revenue,44490
+Outlook,FY27,2,Q2 FY27,Revenue,49244
+Budget,FY27,2,Q2 FY27,Cost of sales,33107.9847
+Actual,FY27,2,Q2 FY27,Cost of sales,33943
+Prior Year,FY27,2,Q2 FY27,Cost of sales,30800
+Outlook,FY27,2,Q2 FY27,Cost of sales,33943
+Budget,FY27,2,Q2 FY27,Gross profit,14795.3255
+Actual,FY27,2,Q2 FY27,Gross profit,15301
+Prior Year,FY27,2,Q2 FY27,Gross profit,13690
+Outlook,FY27,2,Q2 FY27,Gross profit,15301
+Budget,FY27,2,Q2 FY27,Selling and marketing,2433.9118
+Actual,FY27,2,Q2 FY27,Selling and marketing,2489
+Prior Year,FY27,2,Q2 FY27,Selling and marketing,2224
+Outlook,FY27,2,Q2 FY27,Selling and marketing,2489
+Budget,FY27,2,Q2 FY27,General and administrative,2301.7185
+Actual,FY27,2,Q2 FY27,General and administrative,2482
+Prior Year,FY27,2,Q2 FY27,General and administrative,2113
+Outlook,FY27,2,Q2 FY27,General and administrative,2482
+Budget,FY27,2,Q2 FY27,Other operating expenses,0
+Actual,FY27,2,Q2 FY27,Other operating expenses,0
+Prior Year,FY27,2,Q2 FY27,Other operating expenses,0
+Outlook,FY27,2,Q2 FY27,Other operating expenses,0
+Budget,FY27,2,Q2 FY27,Total operating expenses,4735.6303
+Actual,FY27,2,Q2 FY27,Total operating expenses,4971
+Prior Year,FY27,2,Q2 FY27,Total operating expenses,4337
+Outlook,FY27,2,Q2 FY27,Total operating expenses,4971
+Budget,FY27,2,Q2 FY27,Operating profit,10059.6951
+Actual,FY27,2,Q2 FY27,Operating profit,10330
+Prior Year,FY27,2,Q2 FY27,Operating profit,9353
+Outlook,FY27,2,Q2 FY27,Operating profit,10330
+Budget,FY27,2,Q2 FY27,Depreciation and amortisation,1286.775
+Actual,FY27,2,Q2 FY27,Depreciation and amortisation,1359
+Prior Year,FY27,2,Q2 FY27,Depreciation and amortisation,1182
+Outlook,FY27,2,Q2 FY27,Depreciation and amortisation,1359
+Budget,FY27,2,Q2 FY27,EBITDA,11346.4701
+Actual,FY27,2,Q2 FY27,EBITDA,11689
+Prior Year,FY27,2,Q2 FY27,EBITDA,10535
+Outlook,FY27,2,Q2 FY27,EBITDA,11689
+Budget,FY27,2,Q2 FY27,"Other income, net",841.725
+Actual,FY27,2,Q2 FY27,"Other income, net",733
+Prior Year,FY27,2,Q2 FY27,"Other income, net",876
+Outlook,FY27,2,Q2 FY27,"Other income, net",733
+Budget,FY27,2,Q2 FY27,Profit before tax,10901.4201
+Actual,FY27,2,Q2 FY27,Profit before tax,11063
+Prior Year,FY27,2,Q2 FY27,Profit before tax,10229
+Outlook,FY27,2,Q2 FY27,Profit before tax,11063
+Budget,FY27,2,Q2 FY27,Income tax expense,3066.5195
+Actual,FY27,2,Q2 FY27,Income tax expense,3225
+Prior Year,FY27,2,Q2 FY27,Income tax expense,2854
+Outlook,FY27,2,Q2 FY27,Income tax expense,3225
+Budget,FY27,2,Q2 FY27,Net profit,7834.9006
+Actual,FY27,2,Q2 FY27,Net profit,7838
+Prior Year,FY27,2,Q2 FY27,Net profit,7375
+Outlook,FY27,2,Q2 FY27,Net profit,7838
+Budget,FY27,2,Q2 FY27,Net profit attributable to owners,7825.8626
+Actual,FY27,2,Q2 FY27,Net profit attributable to owners,7823
+Prior Year,FY27,2,Q2 FY27,Net profit attributable to owners,7364
+Outlook,FY27,2,Q2 FY27,Net profit attributable to owners,7823
+Budget,FY27,2,Q2 FY27,Basic EPS,19.3414
+Actual,FY27,2,Q2 FY27,Basic EPS,19.32
+Prior Year,FY27,2,Q2 FY27,Basic EPS,17.76
+Outlook,FY27,2,Q2 FY27,Basic EPS,19.32
+Budget,FY27,3,Q3 FY27,Revenue,48124.4418
+Prior Year,FY27,3,Q3 FY27,Revenue,45479
+Outlook,FY27,3,Q3 FY27,Revenue,49321.7291
+Budget,FY27,3,Q3 FY27,Cost of sales,33260.8181
+Prior Year,FY27,3,Q3 FY27,Cost of sales,32652
+Outlook,FY27,3,Q3 FY27,Cost of sales,33896.3843
+Budget,FY27,3,Q3 FY27,Gross profit,14863.6238
+Prior Year,FY27,3,Q3 FY27,Gross profit,12827
+Outlook,FY27,3,Q3 FY27,Gross profit,15425.3448
+Budget,FY27,3,Q3 FY27,Selling and marketing,2445.1473
+Prior Year,FY27,3,Q3 FY27,Selling and marketing,2292
+Outlook,FY27,3,Q3 FY27,Selling and marketing,2559.3349
+Budget,FY27,3,Q3 FY27,General and administrative,2312.3437
+Prior Year,FY27,3,Q3 FY27,General and administrative,2180
+Outlook,FY27,3,Q3 FY27,General and administrative,2494.5544
+Budget,FY27,3,Q3 FY27,Other operating expenses,0
+Prior Year,FY27,3,Q3 FY27,Other operating expenses,0
+Outlook,FY27,3,Q3 FY27,Other operating expenses,0
+Budget,FY27,3,Q3 FY27,Total operating expenses,4757.491
+Prior Year,FY27,3,Q3 FY27,Total operating expenses,4472
+Outlook,FY27,3,Q3 FY27,Total operating expenses,5053.8894
+Budget,FY27,3,Q3 FY27,Operating profit,10106.1328
+Prior Year,FY27,3,Q3 FY27,Operating profit,8355
+Outlook,FY27,3,Q3 FY27,Operating profit,10371.4555
+Budget,FY27,3,Q3 FY27,Depreciation and amortisation,1286.775
+Prior Year,FY27,3,Q3 FY27,Depreciation and amortisation,1155
+Outlook,FY27,3,Q3 FY27,Depreciation and amortisation,1359
+Budget,FY27,3,Q3 FY27,EBITDA,11392.9078
+Prior Year,FY27,3,Q3 FY27,EBITDA,9510
+Outlook,FY27,3,Q3 FY27,EBITDA,11730.4555
+Budget,FY27,3,Q3 FY27,"Other income, net",841.725
+Prior Year,FY27,3,Q3 FY27,"Other income, net",874
+Outlook,FY27,3,Q3 FY27,"Other income, net",799
+Budget,FY27,3,Q3 FY27,Profit before tax,10947.8578
+Prior Year,FY27,3,Q3 FY27,Profit before tax,9229
+Outlook,FY27,3,Q3 FY27,Profit before tax,11170.4555
+Budget,FY27,3,Q3 FY27,Income tax expense,3079.5822
+Prior Year,FY27,3,Q3 FY27,Income tax expense,2563
+Outlook,FY27,3,Q3 FY27,Income tax expense,3275.6421
+Budget,FY27,3,Q3 FY27,Net profit,7868.2756
+Prior Year,FY27,3,Q3 FY27,Net profit,6666
+Outlook,FY27,3,Q3 FY27,Net profit,7894.8133
+Budget,FY27,3,Q3 FY27,Net profit attributable to owners,7859.199
+Prior Year,FY27,3,Q3 FY27,Net profit attributable to owners,6654
+Outlook,FY27,3,Q3 FY27,Net profit attributable to owners,7885.7062
+Budget,FY27,3,Q3 FY27,Basic EPS,19.4238
+Prior Year,FY27,3,Q3 FY27,Basic EPS,16.17
+Outlook,FY27,3,Q3 FY27,Basic EPS,19.4749
+Budget,FY27,4,Q4 FY27,Revenue,47557.1314
+Prior Year,FY27,4,Q4 FY27,Revenue,46402
+Outlook,FY27,4,Q4 FY27,Revenue,48751.0325
+Budget,FY27,4,Q4 FY27,Cost of sales,32868.726
+Prior Year,FY27,4,Q4 FY27,Cost of sales,32058
+Outlook,FY27,4,Q4 FY27,Cost of sales,33504.1727
+Budget,FY27,4,Q4 FY27,Gross profit,14688.4054
+Prior Year,FY27,4,Q4 FY27,Gross profit,14344
+Outlook,FY27,4,Q4 FY27,Gross profit,15246.8598
+Budget,FY27,4,Q4 FY27,Selling and marketing,2416.3229
+Prior Year,FY27,4,Q4 FY27,Selling and marketing,2354
+Outlook,FY27,4,Q4 FY27,Selling and marketing,2529.7211
+Budget,FY27,4,Q4 FY27,General and administrative,2285.0849
+Prior Year,FY27,4,Q4 FY27,General and administrative,2247
+Outlook,FY27,4,Q4 FY27,General and administrative,2465.6902
+Budget,FY27,4,Q4 FY27,Other operating expenses,0
+Prior Year,FY27,4,Q4 FY27,Other operating expenses,0
+Outlook,FY27,4,Q4 FY27,Other operating expenses,0
+Budget,FY27,4,Q4 FY27,Total operating expenses,4701.4078
+Prior Year,FY27,4,Q4 FY27,Total operating expenses,4601
+Outlook,FY27,4,Q4 FY27,Total operating expenses,4995.4113
+Budget,FY27,4,Q4 FY27,Operating profit,9986.9976
+Prior Year,FY27,4,Q4 FY27,Operating profit,9743
+Outlook,FY27,4,Q4 FY27,Operating profit,10251.4484
+Budget,FY27,4,Q4 FY27,Depreciation and amortisation,1286.775
+Prior Year,FY27,4,Q4 FY27,Depreciation and amortisation,1424
+Outlook,FY27,4,Q4 FY27,Depreciation and amortisation,1359
+Budget,FY27,4,Q4 FY27,EBITDA,11273.7726
+Prior Year,FY27,4,Q4 FY27,EBITDA,11167
+Outlook,FY27,4,Q4 FY27,EBITDA,11610.4484
+Budget,FY27,4,Q4 FY27,"Other income, net",841.725
+Prior Year,FY27,4,Q4 FY27,"Other income, net",1054
+Outlook,FY27,4,Q4 FY27,"Other income, net",799
+Budget,FY27,4,Q4 FY27,Profit before tax,10828.7226
+Prior Year,FY27,4,Q4 FY27,Profit before tax,10797
+Outlook,FY27,4,Q4 FY27,Profit before tax,11050.4484
+Budget,FY27,4,Q4 FY27,Income tax expense,3046.07
+Prior Year,FY27,4,Q4 FY27,Income tax expense,2288
+Outlook,FY27,4,Q4 FY27,Income tax expense,3240.4511
+Budget,FY27,4,Q4 FY27,Net profit,7782.6526
+Prior Year,FY27,4,Q4 FY27,Net profit,8509
+Outlook,FY27,4,Q4 FY27,Net profit,7809.9974
+Budget,FY27,4,Q4 FY27,Net profit attributable to owners,7773.6748
+Prior Year,FY27,4,Q4 FY27,Net profit attributable to owners,8501
+Outlook,FY27,4,Q4 FY27,Net profit attributable to owners,7800.9881
+Budget,FY27,4,Q4 FY27,Basic EPS,19.2124
+Prior Year,FY27,4,Q4 FY27,Basic EPS,21.01
+Outlook,FY27,4,Q4 FY27,Basic EPS,19.2656

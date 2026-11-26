@@ -1,0 +1,19 @@
+Account,AccountOrder,AccountType
+Revenue,1,Income
+Cost of sales,2,Expense
+Gross profit,3,Profit
+Selling and marketing,4,Expense
+General and administrative,5,Expense
+Other operating expenses,6,Expense
+Total operating expenses,7,Expense
+Operating profit,8,Profit
+Depreciation and amortisation,9,Expense
+EBITDA,10,Profit
+"Other income, net",11,Income
+Profit before tax,12,Profit
+Income tax expense,13,Expense
+Net profit,14,Profit
+Net profit attributable to owners,15,Profit
+Basic EPS,16,Profit
+Segment revenue,101,Income
+Segment profit,102,Profit

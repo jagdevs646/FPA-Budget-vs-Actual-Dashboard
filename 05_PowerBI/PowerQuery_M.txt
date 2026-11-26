@@ -1,0 +1,73 @@
+// =====================================================================================
+// Power Query (M) for the eight CSV tables.
+// 1. Home > Transform data > Manage parameters > New: name DataFolder, type Text,
+//    value = full path of the 05_PowerBI\data folder ending with a backslash,
+//    for example  C:\Projects\Infosys_FPA_Budget_vs_Actual\05_PowerBI\data\
+// 2. For each query below: New source > Blank query > Advanced editor > paste > rename
+//    the query to the name shown in the comment.
+// Simpler alternative: Get data > Text/CSV and load each file; the column types below
+// are what Power BI detects automatically.
+// =====================================================================================
+
+// ---- FactFinancials
+let
+    Source = Csv.Document(File.Contents(DataFolder & "FactFinancials.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Headers, {{"Scenario", type text}, {"FiscalYear", type text}, {"QuarterNo", Int64.Type}, {"Period", type text}, {"Account", type text}, {"Value", type number}}, "en-US")
+in
+    Typed
+
+// ---- FactSegment
+let
+    Source = Csv.Document(File.Contents(DataFolder & "FactSegment.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Headers, {{"Scenario", type text}, {"FiscalYear", type text}, {"QuarterNo", Int64.Type}, {"Period", type text}, {"Account", type text}, {"Segment", type text}, {"Value", type number}}, "en-US")
+in
+    Typed
+
+// ---- FactBridge
+let
+    Source = Csv.Document(File.Contents(DataFolder & "FactBridge.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Headers, {{"Period", type text}, {"StepOrder", Int64.Type}, {"Step", type text}, {"StepType", type text}, {"Value", type number}}, "en-US")
+in
+    Typed
+
+// ---- DimAccount
+let
+    Source = Csv.Document(File.Contents(DataFolder & "DimAccount.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Headers, {{"Account", type text}, {"AccountOrder", Int64.Type}, {"AccountType", type text}})
+in
+    Typed
+
+// ---- DimScenario
+let
+    Source = Csv.Document(File.Contents(DataFolder & "DimScenario.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Headers, {{"Scenario", type text}, {"ScenarioOrder", Int64.Type}})
+in
+    Typed
+
+// ---- DimPeriod
+let
+    Source = Csv.Document(File.Contents(DataFolder & "DimPeriod.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Headers, {{"QuarterNo", Int64.Type}, {"Period", type text}, {"FiscalYear", type text}, {"IsReported", Int64.Type}})
+in
+    Typed
+
+// ---- DimSegment
+let
+    Source = Csv.Document(File.Contents(DataFolder & "DimSegment.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+    Typed = Table.TransformColumnTypes(Headers, {{"Segment", type text}, {"SegmentOrder", Int64.Type}})
+in
+    Typed
+
+// ---- ModelInfo
+let
+    Source = Csv.Document(File.Contents(DataFolder & "ModelInfo.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true])
+in
+    Headers

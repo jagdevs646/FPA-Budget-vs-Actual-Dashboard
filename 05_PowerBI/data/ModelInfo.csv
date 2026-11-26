@@ -1,0 +1,10 @@
+Field,Value
+Company,Infosys Limited
+Ticker,INFY.NS
+Unit,INR crore
+BudgetYear,FY27
+ActualsTo,Q2 FY27
+OutlookScenario,Base
+DataSource,Company filings (offline CSV inputs)
+ExtractedAt,2026-11-12 02:55
+ModelChecks,ALL PASS
